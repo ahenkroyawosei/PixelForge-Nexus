@@ -1,0 +1,25 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class ProjectAssign extends Model
+{
+     protected $fillable = [
+        'project_id',
+        'developer_id',
+      
+    ];
+   
+
+       public function project()
+    {
+        return $this->belongsTo(Project::class,'project_id');
+    }
+
+       public function developer()
+    {
+        return $this->belongsTo(User::class,'developer_id');
+    }
+}
