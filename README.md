@@ -1,61 +1,67 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <strong>PixelForge Nexus</strong><br>
+  <em>A secure online project and asset management system for game development teams</em>
 </p>
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## About PixelForge Nexus
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+PixelForge Nexus is a secure, role-based online system designed to streamline project management and collaboration within game development teams. Developed for Creative SkillZ LLC, it supports managing projects, assigning teams, and sharing essential assets, all with robust security features including strong password hashing and optional Multi-Factor Authentication (MFA).
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## Core Functionality
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### 1. Project Management
+- **Add/Remove Projects:** Admins can create new game projects with details like name, description, and deadlines. They can also mark projects as "Completed."
+- **View Projects:** All users can view active projects.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+### 2. Team Assignment
+- **Assign Team Members:** Project Leads can assign developers to their projects.
+- **View Assigned Projects:** Developers can see the projects they are assigned to.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 3. Asset & Resource Management
+- **Upload Project Documents:** Admins and Project Leads can upload project-related documents such as design docs and meeting notes.
+- **View Documents:** Assigned users can access uploaded documents.
 
-## Laravel Sponsors
+---
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Privilege Separation
 
-### Premium Partners
+- **Admin:** Full control over projects, user accounts, and document uploads.
+- **Project Lead:** Can assign developers to their projects and manage related documents.
+- **Developer:** Can view assigned projects and access documents.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## Security Features
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- **Robust Login System:** Secure password hashing using bcrypt.
+- **Multi-Factor Authentication (MFA):** Optional but recommended for enhanced security. Users can enable MFA via authenticator apps (e.g., Google Authenticator) during account setup.
+- **Role-Based Access Control:** Ensures users can only access data and functions permitted to their role.
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Proposed Pages
 
-## Security Vulnerabilities
+- **Sign In/Register:**  
+  - Existing team members log in.
+  - Admins can register new users (no self-registration).
+- **User Dashboard:**  
+  - Role-specific views showing assigned projects, team management, and document uploads.
+- **Account Settings:**  
+  - Password update and MFA setup.
+- **Project Details:**  
+  - Displays project info, deadlines, team members, and associated documents.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## Getting Started
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+To run PixelForge Nexus locally:
+
+1. Clone this repository.
+   ```bash
+   git clone https://github.com/yourusername/pixelforge-nexus.git
+   cd pixelforge-nexus
